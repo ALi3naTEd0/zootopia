@@ -383,7 +383,7 @@ function PlayScreen({ character, options, selected, isCorrect, score, questionNu
       <div className="w-full max-w-sm grid grid-cols-2 gap-3">
         {options.map((opt) => {
           let style: React.CSSProperties = {}
-          let cls = 'bg-white border-stone-200 text-[#2a1a08] hover:border-amber-300 hover:bg-amber-50'
+          let cls = 'bg-white border-stone-300 text-[#2a1a08] hover:border-amber-400 hover:bg-amber-50'
 
           if (isFeedback) {
             if (opt.id === character.id) {
@@ -394,7 +394,7 @@ function PlayScreen({ character, options, selected, isCorrect, score, questionNu
               cls = 'bg-stone-50 border-stone-100 text-stone-300'
             }
           } else {
-            style = { borderColor: 'rgba(0,0,0,0.08)' }
+            style = { borderColor: 'rgba(0,0,0,0.20)' }
           }
 
           return (
